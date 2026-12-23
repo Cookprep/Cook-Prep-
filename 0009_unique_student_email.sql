@@ -1,0 +1,2 @@
+UPDATE `trials` SET `email` = NULL WHERE `id` = 'akashbodiwala1' AND `role` = 'student' AND lower(trim(`email`)) = (SELECT lower(trim(`email`)) FROM `trials` WHERE `id` = 'akashbodiwala' AND `role` = 'student');--> statement-breakpoint
+CREATE UNIQUE INDEX `trials_student_email_normalized_unique` ON `trials` (lower(trim(`email`))) WHERE `role` = 'student' AND `email` IS NOT NULL AND trim(`email`) <> '';
