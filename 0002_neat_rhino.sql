@@ -1,1 +1,0 @@
-ALTER TABLE `trials` ADD `complimentary` integer;

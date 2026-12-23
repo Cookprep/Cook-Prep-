@@ -1,1 +1,0 @@
-ALTER TABLE `trials` ADD `role` text DEFAULT 'student' NOT NULL;
